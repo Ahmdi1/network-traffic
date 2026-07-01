@@ -1,0 +1,5 @@
+1. CIC-Darknet2020 Dataset on Kaggle
+Link: https://www.kaggle.com/datasets/dhoogla/cicdarknet2020
+
+2. Computer Network Tra!c Dataset on Kaggle
+Link: https://www.kaggle.com/datasets/crawford/computer-network-traffic

@@ -1,0 +1,5 @@
+                          Model  Accuracy  Precision   Recall  F1-score
+ Transformer-LSTM (Darknet2020)  0.937551   0.937655 0.937551  0.937249
+    Baseline LSTM (Darknet2020)  0.794614   0.782878 0.794614  0.781091
+Transformer-LSTM (Host Traffic)  0.243373   0.232041 0.243373  0.222838
+   Baseline LSTM (Host Traffic)  0.173494   0.105914 0.173494  0.079748
